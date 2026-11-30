@@ -16,3 +16,5 @@ AI Usage:
 Used AI to help with the falling leaves
 Used AI for the Turkey NavBar and the side rail with the feather NavLinks
 Use AI to separate the mobile and desktop designs
+
+First I explained to the AI to make the Turkey NavBar, and after a while, I got what I wanted, and then I told it to make the rail NavBar with the feathers on the side to jump across the pages, and after I did that, I asked it to make the falling leaves from the page, which it generated the leaves for me and put it into Javascript.
